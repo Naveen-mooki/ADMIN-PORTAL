@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+instance/
+*.sqlite3
+*.db
+test1.db
+.DS_Store
